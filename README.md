@@ -1,5 +1,8 @@
 # Universal Card Compatibility
 
+> [!WARNING]
+> **All-in-One includes Universal CPU Overhaul and enables it by default. Do not load both mods together.** If you use All-in-One, disable the standalone CPU mod in Mods and restart the game.
+
 Compatibility helper for Yu-Gi-Oh! Rogue Duelist. Place it first in the mod load order. Use **Restore original configuration** before removing it.
 
 [Download v2.2.3](https://github.com/tKwNw/Rogue-Duelist-Card-Compatibility/releases/download/v2.2.3/Universal_Card_Compatibility_Automatic_2.2.3.zip) · [Release notes](https://github.com/tKwNw/Rogue-Duelist-Card-Compatibility/releases/tag/v2.2.3) · [VirusTotal ZIP report](https://www.virustotal.com/gui/file/6c76fea06863137a05296b82eca435771088e01af2beeb6a8a2c10e7ef55b439/detection) · [Changelog](#changelog)
@@ -18,7 +21,7 @@ Tested with Rogue Duelist 0.2.64.
 | Mod | When to use it |
 | --- | --- |
 | [All-in-One](https://github.com/tKwNw/Rogue-Duelist-All-In-One) | Add eras, campaign content, relics, shop settings and optional CPU improvements. |
-| [Universal CPU Overhaul](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul) | Change opponent decisions while keeping your current decks and card pool. |
+| [Universal CPU Overhaul](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul) | Improve opponent decisions when playing without All-in-One. |
 | [Automatic Card Compatibility](https://github.com/tKwNw/Rogue-Duelist-Card-Compatibility) | Resolve overlapping cards when running multiple supported mods. |
 
 ## How it works
