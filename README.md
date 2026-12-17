@@ -2,9 +2,36 @@
 
 Compatibility helper for Yu-Gi-Oh! Rogue Duelist. Place it first in the mod load order. Use **Restore original configuration** before removing it.
 
-## Install from a release
+[Download v2.2.3](https://github.com/tKwNw/Rogue-Duelist-Card-Compatibility/releases/download/v2.2.3/Universal_Card_Compatibility_Automatic_2.2.3.zip) · [Release notes](https://github.com/tKwNw/Rogue-Duelist-Card-Compatibility/releases/tag/v2.2.3) · [VirusTotal ZIP report](https://www.virustotal.com/gui/file/6c76fea06863137a05296b82eca435771088e01af2beeb6a8a2c10e7ef55b439/detection) · [Changelog](#changelog)
 
-Check [Releases](https://github.com/tKwNw/Rogue-Duelist-Card-Compatibility/releases) for a published version first. The in-game link works once a stable release is available.
+Tested with Rogue Duelist 0.2.64.
+
+<details>
+<summary>SHA-256 for Universal_Card_Compatibility_Automatic_2.2.3.zip</summary>
+
+`6c76fea06863137a05296b82eca435771088e01af2beeb6a8a2c10e7ef55b439`
+
+</details>
+
+## Which mod should I use?
+
+| Mod | When to use it |
+| --- | --- |
+| [All-in-One](https://github.com/tKwNw/Rogue-Duelist-All-In-One) | Add eras, campaign content, relics, shop settings and optional CPU improvements. |
+| [Universal CPU Overhaul](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul) | Change opponent decisions while keeping your current decks and card pool. |
+| [Automatic Card Compatibility](https://github.com/tKwNw/Rogue-Duelist-Card-Compatibility) | Resolve overlapping cards when running multiple supported mods. |
+
+## How it works
+
+Use this helper when combining supported card mods that overlap. It checks for duplicate card data, restores verified built-in exclusions and creates separate managed **[Auto]** copies. The original third-party packages stay intact.
+
+1. Put the helper first in the mod load order and restart in modded mode.
+2. Let setup finish before playing. For updates, update the original package and restart.
+3. Before removing the helper, turn on **Restore original configuration** and restart in modded mode. This removes verified managed copies and re-enables their sources. Keep the setting on until you disable the helper.
+
+Skip this helper if you only need the All-in-One collection.
+
+## Install from GitHub
 
 1. Back up your saves between runs.
 2. Open **Mods** and paste the repository address below.
@@ -22,3 +49,28 @@ For manual installation, download the mod ZIP attached to a release and open it 
 If you installed an older ZIP without GitHub updates, install the current release once using the steps above. In **Mods**, turn on **Update automatically** to opt in. The game may ask you to trust changed code again. Restart after updating.
 
 For Tag Duels, both players should use the same game version, mod versions, load order and options.
+
+## Changelog
+
+Release history from the bundled mod manifests, newest first within each mod.
+
+### Automatic Card Compatibility
+
+#### 2.2.3 · 2026-12-17
+
+- Install from the GitHub repository link once. You can then turn on automatic updates in Mods.
+
+#### 2.2.2 · 2026-12-16
+
+- Restore verified collection card data during automatic setup and explicit restoration. Restart before joining Tag rooms.
+
+#### 2.2.1 · 2026-12-15
+
+- Automatically verify and reverse older built-in duplicate suppression in supported collection profiles.
+- Preserve base-game exclusions and selected eras. Stop if backups or installed files fail validation.
+
+#### 2.2.0 · 2026-12-15
+
+- Creates separate compatibility copies without rewriting original package files.
+- Other mods can override individual fields, images and trusted Lua scripts on shared collection cards.
+- Use Restore original configuration before disabling or removing the helper.
