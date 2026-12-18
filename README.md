@@ -5,14 +5,14 @@
 
 Compatibility helper for Yu-Gi-Oh! Rogue Duelist. Place it first in the mod load order. Use **Restore original configuration** before removing it.
 
-[Download v2.2.3](https://github.com/tKwNw/Rogue-Duelist-Card-Compatibility/releases/download/v2.2.3/Universal_Card_Compatibility_Automatic_2.2.3.zip) · [Release notes](https://github.com/tKwNw/Rogue-Duelist-Card-Compatibility/releases/tag/v2.2.3) · [VirusTotal ZIP report](https://www.virustotal.com/gui/file/6c76fea06863137a05296b82eca435771088e01af2beeb6a8a2c10e7ef55b439/detection) · [Changelog](#changelog)
+[Download v2.2.4](https://github.com/tKwNw/Rogue-Duelist-Card-Compatibility/releases/download/v2.2.4/Universal_Card_Compatibility_Automatic_2.2.4.zip) · [Release notes](https://github.com/tKwNw/Rogue-Duelist-Card-Compatibility/releases/tag/v2.2.4) · [VirusTotal hash lookup](https://www.virustotal.com/gui/file/4fe0bab4538f453748c7d0f4243af97bad9f637ea1c642264bc1a3c79ce7b198/detection) · [Changelog](#changelog)
 
 Tested with Rogue Duelist 0.2.64.
 
 <details>
-<summary>SHA-256 for Universal_Card_Compatibility_Automatic_2.2.3.zip</summary>
+<summary>SHA-256 for Universal_Card_Compatibility_Automatic_2.2.4.zip</summary>
 
-`6c76fea06863137a05296b82eca435771088e01af2beeb6a8a2c10e7ef55b439`
+`4fe0bab4538f453748c7d0f4243af97bad9f637ea1c642264bc1a3c79ce7b198`
 
 </details>
 
@@ -58,6 +58,12 @@ For Tag Duels, both players should use the same game version, mod versions, load
 Release history from the bundled mod manifests, newest first within each mod.
 
 ### Automatic Card Compatibility
+
+#### 2.2.4 · 2026-12-18
+
+- Compatibility now loads after All-in-One and waits for restart when module changes are pending.
+- Fixed a false “Mod list changed” error when All-in-One saved verified duplicate-card exclusions during startup. The helper still stops on unexpected changes.
+- This helps players reach the same configuration for Tag Duels after changing modules. Both players still need matching mods and gameplay settings.
 
 #### 2.2.3 · 2026-12-17
 
