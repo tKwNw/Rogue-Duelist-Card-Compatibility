@@ -3,7 +3,7 @@
 > [!WARNING]
 > **All-in-One includes Universal CPU Overhaul and enables it by default. Do not load both mods together.** If you use All-in-One, disable the standalone CPU mod in Mods and restart the game.
 
-Compatibility helper for Yu-Gi-Oh! Rogue Duelist. Place it first in the mod load order. Use **Restore original configuration** before removing it.
+Compatibility helper for Yu-Gi-Oh! Rogue Duelist. Use it when combining supported card mods that overlap. Use **Restore original configuration** before removing it.
 
 [Download v2.2.4](https://github.com/tKwNw/Rogue-Duelist-Card-Compatibility/releases/download/v2.2.4/Universal_Card_Compatibility_Automatic_2.2.4.zip) · [Release notes](https://github.com/tKwNw/Rogue-Duelist-Card-Compatibility/releases/tag/v2.2.4) · [VirusTotal hash lookup](https://www.virustotal.com/gui/file/4fe0bab4538f453748c7d0f4243af97bad9f637ea1c642264bc1a3c79ce7b198/detection) · [Changelog](#changelog)
 
@@ -28,8 +28,8 @@ Tested with Rogue Duelist 0.2.64.
 
 Use this helper when combining supported card mods that overlap. It checks for duplicate card data, restores verified built-in exclusions and creates separate managed **[Auto]** copies. The original third-party packages stay intact.
 
-1. Put the helper first in the mod load order and restart in modded mode.
-2. Let setup finish before playing. For updates, update the original package and restart.
+1. Enable the helper and restart in modded mode. When All-in-One is enabled, the game loads Compatibility 2.2.4 after it automatically, even if the Mods list shows a different order.
+2. Let setup finish before playing. Restart in modded mode after changing All-in-One modules. For updates, update the original package and restart.
 3. Before removing the helper, turn on **Restore original configuration** and restart in modded mode. This removes verified managed copies and re-enables their sources. Keep the setting on until you disable the helper.
 
 Skip this helper if you only need the All-in-One collection.
