@@ -5,14 +5,14 @@
 
 Compatibility helper for Yu-Gi-Oh! Rogue Duelist. Use it when combining supported card mods that overlap. Use **Restore original configuration** before removing it.
 
-[Download v2.2.4](https://github.com/tKwNw/Rogue-Duelist-Card-Compatibility/releases/download/v2.2.4/Universal_Card_Compatibility_Automatic_2.2.4.zip) · [Release notes](https://github.com/tKwNw/Rogue-Duelist-Card-Compatibility/releases/tag/v2.2.4) · [VirusTotal hash lookup](https://www.virustotal.com/gui/file/4fe0bab4538f453748c7d0f4243af97bad9f637ea1c642264bc1a3c79ce7b198/detection) · [Changelog](#changelog)
+[Download v2.2.5](https://github.com/tKwNw/Rogue-Duelist-Card-Compatibility/releases/download/v2.2.5/Universal_Card_Compatibility_Automatic_2.2.5.zip) · [Release notes](https://github.com/tKwNw/Rogue-Duelist-Card-Compatibility/releases/tag/v2.2.5) · [VirusTotal hash lookup](https://www.virustotal.com/gui/file/e4b1672a0e40fdcfb00bbe1f870af3c703d18b4b0194cd36acc4274f55d7c6f1/detection) · [Changelog](#changelog)
 
 Tested with Rogue Duelist 0.2.64.
 
 <details>
-<summary>SHA-256 for Universal_Card_Compatibility_Automatic_2.2.4.zip</summary>
+<summary>SHA-256 for Universal_Card_Compatibility_Automatic_2.2.5.zip</summary>
 
-`4fe0bab4538f453748c7d0f4243af97bad9f637ea1c642264bc1a3c79ce7b198`
+`e4b1672a0e40fdcfb00bbe1f870af3c703d18b4b0194cd36acc4274f55d7c6f1`
 
 </details>
 
@@ -28,7 +28,7 @@ Tested with Rogue Duelist 0.2.64.
 
 Use this helper when combining supported card mods that overlap. It checks for duplicate card data, restores verified built-in exclusions and creates separate managed **[Auto]** copies. The original third-party packages stay intact.
 
-1. Enable the helper and restart in modded mode. When All-in-One is enabled, the game loads Compatibility 2.2.4 after it automatically, even if the Mods list shows a different order.
+1. Enable the helper and restart in modded mode. When All-in-One is enabled, the game loads Compatibility 2.2.5 after it automatically, even if the Mods list shows a different order.
 2. Let setup finish before playing. Restart in modded mode after changing All-in-One modules. For updates, update the original package and restart.
 3. Before removing the helper, turn on **Restore original configuration** and restart in modded mode. This removes verified managed copies and re-enables their sources. Keep the setting on until you disable the helper.
 
@@ -58,6 +58,13 @@ For Tag Duels, both players should use the same game version, mod versions, load
 Release history from the bundled mod manifests, newest first within each mod.
 
 ### Automatic Card Compatibility
+
+#### 2.2.5 · 2026-12-20
+
+- Fixed a Tag Duel mismatch that could occur when two original mods used different JSON formatting but produced identical [Auto] copies.
+- The helper refreshes existing copies on startup and keeps their settings when only the source formatting changes.
+
+Both players should install 2.2.5, restart in modded mode and let the helper finish refreshing the copies. Tag Duels still require matching mods, load order and gameplay settings.
 
 #### 2.2.4 · 2026-12-18
 
