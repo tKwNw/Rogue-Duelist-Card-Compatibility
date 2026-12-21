@@ -2,7 +2,7 @@
 
 Compare overlapping mods for Yu-Gi-Oh! Rogue Duelist, choose which version to use and let the helper handle exact duplicates.
 
-[Download v3.0.0](https://github.com/tKwNw/Rogue-Duelist-Card-Compatibility/releases/download/v3.0.0/Ultimate_Mod_Compatibility_3.0.0.zip) · [Release notes](https://github.com/tKwNw/Rogue-Duelist-Card-Compatibility/releases/tag/v3.0.0) · [VirusTotal hash lookup](https://www.virustotal.com/gui/file/a9e1ecc09cf3f17e7194edc961b8537651cac22d782fdc6f7e9f45c39f5a7499/detection) · [Changelog](#changelog)
+[Download v3.0.0](https://github.com/tKwNw/Rogue-Duelist-Ultimate-Mod-Compatibility/releases/download/v3.0.0/Ultimate_Mod_Compatibility_3.0.0.zip) · [Release notes](https://github.com/tKwNw/Rogue-Duelist-Ultimate-Mod-Compatibility/releases/tag/v3.0.0) · [VirusTotal hash lookup](https://www.virustotal.com/gui/file/a9e1ecc09cf3f17e7194edc961b8537651cac22d782fdc6f7e9f45c39f5a7499/detection) · [Changelog](#changelog)
 
 Tested with Rogue Duelist 0.2.65. The conflict review window is in English.
 
@@ -24,7 +24,7 @@ Tested with Rogue Duelist 0.2.65. The conflict review window is in English.
 | --- | --- |
 | [All-in-One](https://github.com/tKwNw/Rogue-Duelist-All-In-One) | Add eras, campaign content, relics, shop settings and optional CPU improvements. |
 | [Universal CPU Overhaul](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul) | Improve opponent decisions when playing without All-in-One. |
-| [Ultimate Mod Compatibility](https://github.com/tKwNw/Rogue-Duelist-Card-Compatibility) | Review conflicts, choose priorities and manage mod load order. |
+| [Ultimate Mod Compatibility](https://github.com/tKwNw/Rogue-Duelist-Ultimate-Mod-Compatibility) | Review conflicts, choose priorities and manage mod load order. |
 
 ## How it works
 
@@ -45,7 +45,7 @@ Some mods use an **[Auto]** copy. Leave its original disabled. For supported scr
 4. Enable the mod and restart the game. Choose **Start modded** again.
 
 ```text
-https://github.com/tKwNw/Rogue-Duelist-Card-Compatibility
+https://github.com/tKwNw/Rogue-Duelist-Ultimate-Mod-Compatibility
 ```
 
 For manual installation, download the mod ZIP attached to a release and open it through **Mods → Install a mod…**. Leave it zipped. GitHub's source code archives do not contain the mod.
