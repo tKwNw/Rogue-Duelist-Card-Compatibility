@@ -2,19 +2,28 @@
 
 Compare overlapping mods for Yu-Gi-Oh! Rogue Duelist, choose which version to use and let the helper handle exact duplicates.
 
-[Download v3.0.1](https://github.com/tKwNw/Rogue-Duelist-Ultimate-Mod-Compatibility/releases/download/v3.0.1/Ultimate_Mod_Compatibility_3.0.1.zip) · [Release notes](https://github.com/tKwNw/Rogue-Duelist-Ultimate-Mod-Compatibility/releases/tag/v3.0.1) · [VirusTotal hash lookup](https://www.virustotal.com/gui/file/253b6d0b41b52e1aa8f6d70c7e38f3667297f17c984153cc93e2f74f2488212b/detection) · [Changelog](#changelog)
+[Download v3.0.2](https://github.com/tKwNw/Rogue-Duelist-Ultimate-Mod-Compatibility/releases/download/v3.0.2/Ultimate_Mod_Compatibility_3.0.2.zip) · [Release notes](https://github.com/tKwNw/Rogue-Duelist-Ultimate-Mod-Compatibility/releases/tag/v3.0.2) · [VirusTotal hash lookup](https://www.virustotal.com/gui/file/e949cfc3160fe66e6f373b5fe34d4727933eee1b2246be9e85598855ed15ad01/detection) · [Changelog](#changelog)
 
 The conflict review window and Tag Duel prompts are in English.
 
 > [!WARNING]
 > All-in-One includes Universal CPU Overhaul and enables it by default. Leave the standalone CPU mod disabled when using All-in-One.
 
-**Both players should update to 3.0.1.** Install over the existing helper, renew code trust if prompted and restart in modded mode. Back up your saves between runs.
+**Both players should update to 3.0.2.** Install over the existing helper, renew code trust when prompted and restart in modded mode. Back up your saves between runs.
+
+## If startup keeps returning you to vanilla
+
+1. Select **Continue**. Leave **Remove all mods** alone.
+2. Update UMC and trust its code. Enable only Rogue Duelist – Complete Collection and UMC. Disable the other mods and their **[Auto]** copies.
+3. Restart in modded mode once. Let UMC finish cleanup.
+4. Enable the original expansion mods. Restart in modded mode and follow any restart prompts. UMC regenerates the copies it needs automatically.
+
+Before uninstalling UMC, use **Restore original configuration** and let it finish.
 
 <details>
-<summary>SHA-256 for Ultimate_Mod_Compatibility_3.0.1.zip</summary>
+<summary>SHA-256 for Ultimate_Mod_Compatibility_3.0.2.zip</summary>
 
-`253b6d0b41b52e1aa8f6d70c7e38f3667297f17c984153cc93e2f74f2488212b`
+`e949cfc3160fe66e6f373b5fe34d4727933eee1b2246be9e85598855ed15ad01`
 
 </details>
 
@@ -67,6 +76,11 @@ If the game closes unexpectedly, the reminder returns the next time the helper r
 Tested locally with Rogue Duelist 0.2.66 and a simulated room service. Live online play between two PCs remains unverified.
 
 ## Changelog
+
+#### 3.0.2 · 2026-12-22
+
+- UMC prepares compatible card descriptions and text strings during setup so the next startup spends less time applying individual edits. Other edits still use the game’s normal card loader. F8 priorities still apply.
+- The original collection is backed up in local mod storage. UMC restores it when you undo the compatibility changes or disable the collection and run UMC again. No game files need to be changed.
 
 #### 3.0.1 · 2026-12-22
 
