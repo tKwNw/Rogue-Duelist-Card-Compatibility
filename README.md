@@ -2,19 +2,19 @@
 
 Compare overlapping mods for Yu-Gi-Oh! Rogue Duelist, choose which version to use and let the helper handle exact duplicates.
 
-[Download v3.0.0](https://github.com/tKwNw/Rogue-Duelist-Ultimate-Mod-Compatibility/releases/download/v3.0.0/Ultimate_Mod_Compatibility_3.0.0.zip) · [Release notes](https://github.com/tKwNw/Rogue-Duelist-Ultimate-Mod-Compatibility/releases/tag/v3.0.0) · [VirusTotal hash lookup](https://www.virustotal.com/gui/file/a9e1ecc09cf3f17e7194edc961b8537651cac22d782fdc6f7e9f45c39f5a7499/detection) · [Changelog](#changelog)
+[Download v3.0.1](https://github.com/tKwNw/Rogue-Duelist-Ultimate-Mod-Compatibility/releases/download/v3.0.1/Ultimate_Mod_Compatibility_3.0.1.zip) · [Release notes](https://github.com/tKwNw/Rogue-Duelist-Ultimate-Mod-Compatibility/releases/tag/v3.0.1) · [VirusTotal hash lookup](https://www.virustotal.com/gui/file/253b6d0b41b52e1aa8f6d70c7e38f3667297f17c984153cc93e2f74f2488212b/detection) · [Changelog](#changelog)
 
-Tested with Rogue Duelist 0.2.65. The conflict review window is in English.
+The conflict review window and Tag Duel prompts are in English.
 
 > [!WARNING]
 > All-in-One includes Universal CPU Overhaul and enables it by default. Leave the standalone CPU mod disabled when using All-in-One.
 
-**Updating from 2.2.6?** Update the existing helper, renew code trust if prompted, and restart in modded mode. Allow setup to finish and restart again if requested. Leave automatic priorities in place unless you want a particular version.
+**Both players should update to 3.0.1.** Install over the existing helper, renew code trust if prompted and restart in modded mode. Back up your saves between runs.
 
 <details>
-<summary>SHA-256 for Ultimate_Mod_Compatibility_3.0.0.zip</summary>
+<summary>SHA-256 for Ultimate_Mod_Compatibility_3.0.1.zip</summary>
 
-`a9e1ecc09cf3f17e7194edc961b8537651cac22d782fdc6f7e9f45c39f5a7499`
+`253b6d0b41b52e1aa8f6d70c7e38f3667297f17c984153cc93e2f74f2488212b`
 
 </details>
 
@@ -54,9 +54,27 @@ For manual installation, download the mod ZIP attached to a release and open it 
 
 If you installed an older ZIP without GitHub updates, install the current release once using the steps above. In **Mods**, turn on **Update automatically** to opt in. The game may ask you to trust changed code again. Restart after updating.
 
-For Tag Duels, both players should use the same game version, mod versions, load order, priorities and options. Live Tag Duel compatibility has not been verified for this release.
+## Tag Duels
+
+Use the same game version and original mod ZIPs. When you join a room, the helper exchanges mod IDs, names, versions, file hashes, active options, load order and applicable conflict choices with your partner to explain mismatches.
+
+1. **Guest** — Review the proposed changes and select **Match host** or **Cancel**. Install missing mods and resolve version differences separately. Matching leaves installed files, code trust and saves under your control.
+2. **Host** — Keep the room open while your partner restarts. Several automatic restarts may be needed to rebuild compatibility copies.
+3. **Guest** — After leaving, select **Restore settings** to return to the original setup, **Later** to keep the backup or **Keep host settings** to delete it after confirmation. Deleting the backup is permanent. Your next match will back up the settings you then have.
+
+If the game closes unexpectedly, the reminder returns the next time the helper runs. You can also restore from **F8 → Tag Duel**. The backup covers mod options, load order and F8 priorities. Keep a separate backup of your saves.
+
+Tested locally with Rogue Duelist 0.2.66 and a simulated room service. Live online play between two PCs remains unverified.
 
 ## Changelog
+
+#### 3.0.1 · 2026-12-22
+
+- Tag Duels now identify differences in loaded mods, versions, files, options, load order and F8 priorities. Open **F8 → Tag Duel** to inspect your setup.
+- Guests can preview and apply the host’s settings, order and supported priorities. The helper backs up the guest’s setup, notifies the host, restarts the game and tries to rejoin the same room.
+- If rejoining fails, retry, join another room or restore your settings. Matching another host preserves the first backup.
+- After leaving or on the next modded launch, restore your original setup, decide later or keep the current settings and delete the backup. Restoration restarts the game automatically.
+- Automatic copies now choose the same artwork when a ZIP contains multiple images for one card, regardless of file order.
 
 #### 3.0.0 · 2026-12-21
 
