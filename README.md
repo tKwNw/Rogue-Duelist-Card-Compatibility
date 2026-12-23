@@ -2,14 +2,14 @@
 
 Compare overlapping mods for Yu-Gi-Oh! Rogue Duelist, choose which version to use and let the helper handle exact duplicates.
 
-[Download v3.0.3](https://github.com/tKwNw/Rogue-Duelist-Ultimate-Mod-Compatibility/releases/download/v3.0.3/Ultimate_Mod_Compatibility_3.0.3.zip) · [Release notes](https://github.com/tKwNw/Rogue-Duelist-Ultimate-Mod-Compatibility/releases/tag/v3.0.3) · [VirusTotal hash lookup](https://www.virustotal.com/gui/file/0b3e9c5ef9b2a9e84f0f259bf6e501aff6c2500a6b3a958c295074322ca5270e/detection) · [Changelog](#changelog)
+[Download v3.0.4](https://github.com/tKwNw/Rogue-Duelist-Ultimate-Mod-Compatibility/releases/download/v3.0.4/Ultimate_Mod_Compatibility_3.0.4.zip) · [Release notes](https://github.com/tKwNw/Rogue-Duelist-Ultimate-Mod-Compatibility/releases/tag/v3.0.4) · [VirusTotal hash lookup](https://www.virustotal.com/gui/file/b885de0536fff4217eb3aba3826ea64fdde7fd7ff33a7cffb8b246e623192393/detection) · [Changelog](#changelog)
 
 The conflict review window and Tag Duel prompts are in English.
 
 > [!WARNING]
 > All-in-One includes Universal CPU Overhaul and enables it by default. Leave the standalone CPU mod disabled when using All-in-One.
 
-**Both players should update to 3.0.3.** Install over the existing helper, renew code trust when prompted and restart in modded mode. Back up your saves between runs.
+**Both players should update to 3.0.4.** Install over the existing helper, renew code trust when prompted and restart in modded mode. Back up your saves between runs.
 
 ## If startup keeps returning you to vanilla
 
@@ -21,9 +21,9 @@ The conflict review window and Tag Duel prompts are in English.
 Before uninstalling UMC, use **Restore original configuration** and let it finish.
 
 <details>
-<summary>SHA-256 for Ultimate_Mod_Compatibility_3.0.3.zip</summary>
+<summary>SHA-256 for Ultimate_Mod_Compatibility_3.0.4.zip</summary>
 
-`0b3e9c5ef9b2a9e84f0f259bf6e501aff6c2500a6b3a958c295074322ca5270e`
+`b885de0536fff4217eb3aba3826ea64fdde7fd7ff33a7cffb8b246e623192393`
 
 </details>
 
@@ -76,6 +76,12 @@ If the game closes unexpectedly, the reminder returns the next time the helper r
 Tested locally with Rogue Duelist 0.2.66 and a simulated room service. Live online play between two PCs remains unverified.
 
 ## Changelog
+
+#### 3.0.4 · 2026-12-23
+
+- When Tag Duel rejects a connection, both players can see the paths of changed files and which files only one player loaded. Open **F8 → Tag Duel** to revisit the last file report in the same session.
+- The report identifies differing All-in-One module switches, compatibility records and matching backups when available. For selected JSON files it checks whether the parsed data matches. If the cause is unknown, the report says so.
+- After a mismatch, UMC exchanges mod-relative file paths, hashes and the All-in-One module selection for affected shared mods. File contents stay on each device. The game still blocks mismatched connections.
 
 #### 3.0.3 · 2026-12-22
 
