@@ -2,14 +2,14 @@
 
 Compare overlapping mods for Yu-Gi-Oh! Rogue Duelist, choose which version to use and let the helper handle exact duplicates.
 
-[Download v3.0.5](https://github.com/tKwNw/Rogue-Duelist-Ultimate-Mod-Compatibility/releases/download/v3.0.5/Ultimate_Mod_Compatibility_3.0.5.zip) · [Release notes](https://github.com/tKwNw/Rogue-Duelist-Ultimate-Mod-Compatibility/releases/tag/v3.0.5) · [VirusTotal hash lookup](https://www.virustotal.com/gui/file/477649b6702813df2fcb4f0cc29ec7eea8aa9e1fbe3075dc63e86f17b4e8c220/detection) · [Changelog](#changelog)
+[Download v3.1.0](https://github.com/tKwNw/Rogue-Duelist-Ultimate-Mod-Compatibility/releases/download/v3.1.0/Ultimate_Mod_Compatibility_3.1.0.zip) · [Release notes](https://github.com/tKwNw/Rogue-Duelist-Ultimate-Mod-Compatibility/releases/tag/v3.1.0) · [VirusTotal hash lookup](https://www.virustotal.com/gui/file/0b8a8544e7a8d06a9917a744df5b927a198a8f05e1fef4f48432fadd6d7c5671/detection) · [Changelog](#changelog)
 
-The conflict review window and Tag Duel prompts are in English.
+The conflict review window, health checks, guide and Tag Duel prompts are in English.
 
 > [!WARNING]
 > All-in-One includes Universal CPU Overhaul and enables it by default. Leave the standalone CPU mod disabled when using All-in-One.
 
-**Both players should update to 3.0.5.** Install over the existing helper, renew code trust when prompted and restart in modded mode. Back up your saves between runs.
+**Both players should update to 3.1.0.** Install over the existing helper, renew code trust when prompted and restart in modded mode. Back up your saves between runs.
 
 ## If startup keeps returning you to vanilla
 
@@ -21,9 +21,9 @@ The conflict review window and Tag Duel prompts are in English.
 Before uninstalling UMC, use **Restore original configuration** and let it finish.
 
 <details>
-<summary>SHA-256 for Ultimate_Mod_Compatibility_3.0.5.zip</summary>
+<summary>SHA-256 for Ultimate_Mod_Compatibility_3.1.0.zip</summary>
 
-`477649b6702813df2fcb4f0cc29ec7eea8aa9e1fbe3075dc63e86f17b4e8c220`
+`0b8a8544e7a8d06a9917a744df5b927a198a8f05e1fef4f48432fadd6d7c5671`
 
 </details>
 
@@ -38,13 +38,21 @@ Before uninstalling UMC, use **Restore original configuration** and let it finis
 ## How it works
 
 1. Enable the helper alongside the original mods. Start modded and restart if prompted. The helper loads after All-in-One automatically.
-2. Open **Mods → Mod conflicts** or press **F8** on the title screen. The count includes overlaps that Auto can already handle. Check **Needs attention** for problems that need manual review.
+2. Open **Mods → Mod conflicts** or press **F8** on the title screen. The Mod Manager shows the number needing attention. The **Conflicts** tab also includes automatic merges and your saved choices.
 3. Use **Compare versions** to inspect differences. Choose a priority or leave it on Auto. To apply a preference to many items, filter by mod and choose **Prefer filtered mod**. Select **Save priorities** and restart in modded mode.
 4. In the helper's settings, turn on **Keep recommended load order** to sort supported mods on startup. Enable **Review only** to preview without applying changes. Turn it off and restart to apply your choices.
 
 Some mods use an **[Auto]** copy. Leave its original disabled. For supported scripted mods, the helper keeps the original ID and saves the original files locally before applying changes. Update the original mod when a new version is available. A code priority changes the load order of the whole mod. It cannot safely combine arbitrary scripts or supply missing dependencies.
 
 **Before removing the helper**, enable **Restore original configuration** and restart in modded mode. Wait for confirmation, then disable the helper before turning off restoration.
+
+## Check and repair
+
+Start at the title screen and open **F8 → Health**. Check the blockers before changing priorities. If you need help, open **F8 → Help**.
+
+- Turn off **Review only** and **Restore original configuration** before repairing. Restart modded after changing either option. Resolve any guest backup first.
+- **Repair all** keeps saved priorities. Review any required originals it offers to enable. If UMC cannot verify a backup, reinstall the affected original ZIP and restart modded. Leave managed copies alone.
+- **Reset and rebuild** clears F8 priorities and rebuilds in recommended order. Back up saves separately. Neither action downloads missing mods or grants code trust.
 
 ## Install from GitHub
 
@@ -65,7 +73,9 @@ If you installed an older ZIP without GitHub updates, install the current releas
 
 ## Tag Duels
 
-Use the same game version and original mod ZIPs. When you join a room, the helper exchanges mod IDs, names, versions, file hashes, active options, load order and applicable conflict choices with your partner to explain mismatches.
+Use the same game version and original mod ZIPs. Compare **Loaded setup** codes in **F8 → Health**. The host can send an **Export setup** JSON file to the guest, who can preview it with **Compare host setup**. A setup file contains mod identifiers, names, versions, hashes, order, options and priorities. A diagnostic report contains additional details such as loader errors and the last comparison. Review either file before sharing.
+
+After a rejected connection, UMC can exchange relative mod file paths, hashes and the All-in-One module selection to identify differences. File contents stay local. When you join a room, the helper exchanges mod IDs, names, versions, file hashes, active options, load order and applicable conflict choices with your partner to explain mismatches.
 
 1. **Guest** — Review the proposed changes and select **Match host** or **Cancel**. Install missing mods and resolve version differences separately. Matching leaves installed files, code trust and saves under your control.
 2. **Host** — Keep the room open while your partner restarts. Several automatic restarts may be needed to rebuild compatibility copies.
@@ -76,6 +86,14 @@ If the game closes unexpectedly, the reminder returns the next time the helper r
 Tested locally with Rogue Duelist 0.2.66 and a simulated room service. Live online play between two PCs remains unverified.
 
 ## Changelog
+
+#### 3.1.0 · 2026-12-23
+
+- Open **F8 → Health** to check installed files, load order, dependencies and Tag Duel readiness. **F8 → Help** opens the repair guide even if the check fails.
+- UMC can rebuild damaged managed copies and recover missing collection backup records when it can verify the original data. If verification fails, the scan can still show conflicts for other mods. **Repair all** preserves priorities. **Reset and rebuild** clears them and applies recommended order.
+- Filter automatic merges, your own choices and items needing attention separately. The scan also flags missing signature card names and missing or repeated character keys.
+- Compare loaded setup codes or use **Export setup** and **Compare host setup** before joining. Guests can preview settings and rebuild compatible copies from matching local originals. Recommended order now sorts other mods by ID after known mods, subject to dependencies and priorities.
+- Restore settings from a successful Tag Duel connection when available. Restart safeguards limit repeated attempts. For troubleshooting, use **Export report** and review the JSON before sharing it.
 
 #### 3.0.5 · 2026-12-23
 
