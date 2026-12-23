@@ -2,14 +2,14 @@
 
 Compare overlapping mods for Yu-Gi-Oh! Rogue Duelist, choose which version to use and let the helper handle exact duplicates.
 
-[Download v3.1.0](https://github.com/tKwNw/Rogue-Duelist-Ultimate-Mod-Compatibility/releases/download/v3.1.0/Ultimate_Mod_Compatibility_3.1.0.zip) · [Release notes](https://github.com/tKwNw/Rogue-Duelist-Ultimate-Mod-Compatibility/releases/tag/v3.1.0) · [VirusTotal hash lookup](https://www.virustotal.com/gui/file/0b8a8544e7a8d06a9917a744df5b927a198a8f05e1fef4f48432fadd6d7c5671/detection) · [Changelog](#changelog)
+[Download v3.1.1](https://github.com/tKwNw/Rogue-Duelist-Ultimate-Mod-Compatibility/releases/download/v3.1.1/Ultimate_Mod_Compatibility_3.1.1.zip) · [Release notes](https://github.com/tKwNw/Rogue-Duelist-Ultimate-Mod-Compatibility/releases/tag/v3.1.1) · [VirusTotal hash lookup](https://www.virustotal.com/gui/file/846574ea21820b76fa585b672b4c6556221e2d9719b53106e7ae5e874dc65b76/detection) · [Changelog](#changelog)
 
 The conflict review window, health checks, guide and Tag Duel prompts are in English.
 
 > [!WARNING]
 > All-in-One includes Universal CPU Overhaul and enables it by default. Leave the standalone CPU mod disabled when using All-in-One.
 
-**Both players should update to 3.1.0.** Install over the existing helper, renew code trust when prompted and restart in modded mode. Back up your saves between runs.
+**Both players should update to 3.1.1.** Install over the existing helper, renew code trust when prompted and restart in modded mode. Back up your saves between runs.
 
 ## If startup keeps returning you to vanilla
 
@@ -21,9 +21,9 @@ The conflict review window, health checks, guide and Tag Duel prompts are in Eng
 Before uninstalling UMC, use **Restore original configuration** and let it finish.
 
 <details>
-<summary>SHA-256 for Ultimate_Mod_Compatibility_3.1.0.zip</summary>
+<summary>SHA-256 for Ultimate_Mod_Compatibility_3.1.1.zip</summary>
 
-`0b8a8544e7a8d06a9917a744df5b927a198a8f05e1fef4f48432fadd6d7c5671`
+`846574ea21820b76fa585b672b4c6556221e2d9719b53106e7ae5e874dc65b76`
 
 </details>
 
@@ -86,6 +86,11 @@ If the game closes unexpectedly, the reminder returns the next time the helper r
 Tested locally with Rogue Duelist 0.2.66 and a simulated room service. Live online play between two PCs remains unverified.
 
 ## Changelog
+
+#### 3.1.1 · 2026-12-23
+
+- UMC dialogs stay inside the game window when you resize it or change the UI scale. The Help guide keeps Close visible while you scroll. UMC leaves the game’s scale setting unchanged.
+- On small screens, scroll the entire Conflicts or Exact duplicates panel to move the filters out of the way and see more entries.
 
 #### 3.1.0 · 2026-12-23
 
