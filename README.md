@@ -2,14 +2,16 @@
 
 Compare overlapping mods for Yu-Gi-Oh! Rogue Duelist, choose which version to use and let the helper handle exact duplicates.
 
-[Download v3.1.1](https://github.com/tKwNw/Rogue-Duelist-Ultimate-Mod-Compatibility/releases/download/v3.1.1/Ultimate_Mod_Compatibility_3.1.1.zip) · [Release notes](https://github.com/tKwNw/Rogue-Duelist-Ultimate-Mod-Compatibility/releases/tag/v3.1.1) · [VirusTotal hash lookup](https://www.virustotal.com/gui/file/846574ea21820b76fa585b672b4c6556221e2d9719b53106e7ae5e874dc65b76/detection) · [Changelog](#changelog)
+**untested, might be scuffed**
+
+[Download v3.1.2](https://github.com/tKwNw/Rogue-Duelist-Ultimate-Mod-Compatibility/releases/download/v3.1.2/Ultimate_Mod_Compatibility_3.1.2.zip) · [Release notes](https://github.com/tKwNw/Rogue-Duelist-Ultimate-Mod-Compatibility/releases/tag/v3.1.2) · [VirusTotal hash lookup](https://www.virustotal.com/gui/file/4a56a89dbe497a0d1b2e1fee246d83f33f623a8e472ace5ae462d9e76d8209ec/detection) · [Changelog](#changelog)
 
 The conflict review window, health checks, guide and Tag Duel prompts are in English.
 
 > [!WARNING]
 > All-in-One includes Universal CPU Overhaul and enables it by default. Leave the standalone CPU mod disabled when using All-in-One.
 
-**Both players should update to 3.1.1.** Install over the existing helper, renew code trust when prompted and restart in modded mode. Back up your saves between runs.
+**Both players should update to 3.1.2.** Install over the existing helper, renew code trust when prompted and restart in modded mode. Back up your saves between runs.
 
 ## If startup keeps returning you to vanilla
 
@@ -21,9 +23,9 @@ The conflict review window, health checks, guide and Tag Duel prompts are in Eng
 Before uninstalling UMC, use **Restore original configuration** and let it finish.
 
 <details>
-<summary>SHA-256 for Ultimate_Mod_Compatibility_3.1.1.zip</summary>
+<summary>SHA-256 for Ultimate_Mod_Compatibility_3.1.2.zip</summary>
 
-`846574ea21820b76fa585b672b4c6556221e2d9719b53106e7ae5e874dc65b76`
+`4a56a89dbe497a0d1b2e1fee246d83f33f623a8e472ace5ae462d9e76d8209ec`
 
 </details>
 
@@ -83,9 +85,15 @@ After a rejected connection, UMC can exchange relative mod file paths, hashes an
 
 If the game closes unexpectedly, the reminder returns the next time the helper runs. You can also restore from **F8 → Tag Duel**. The backup covers mod options, load order and F8 priorities. Keep a separate backup of your saves.
 
-Tested locally with Rogue Duelist 0.2.66 and a simulated room service. Live online play between two PCs remains unverified.
+For Rogue Duelist 0.2.67. Live online play between two PCs remains unverified.
 
 ## Changelog
+
+#### 3.1.2 · 2026-12-24
+
+untested, might be scuffed
+
+Restores startup, conflict checks and Tag Duel settings matching on desktop and itch.io in Rogue Duelist 0.2.67. Guests can back up their settings, match the host, rejoin and restore their settings after leaving.
 
 #### 3.1.1 · 2026-12-23
 
