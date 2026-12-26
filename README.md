@@ -2,16 +2,14 @@
 
 Compare overlapping mods for Yu-Gi-Oh! Rogue Duelist, choose which version to use and let the helper handle exact duplicates.
 
-**untested, might be scuffed**
-
-[Download v3.1.3](https://github.com/tKwNw/Rogue-Duelist-Ultimate-Mod-Compatibility/releases/download/v3.1.3/Ultimate_Mod_Compatibility_3.1.3.zip) · [Release notes](https://github.com/tKwNw/Rogue-Duelist-Ultimate-Mod-Compatibility/releases/tag/v3.1.3) · [VirusTotal hash lookup](https://www.virustotal.com/gui/file/8c341ff032a54daa1f592742098757cc04aafbbb405ddc712e47193314fea69d/detection) · [Changelog](#changelog)
+[Download v3.1.4](https://github.com/tKwNw/Rogue-Duelist-Ultimate-Mod-Compatibility/releases/download/v3.1.4/Ultimate_Mod_Compatibility_3.1.4.zip) · [Release notes](https://github.com/tKwNw/Rogue-Duelist-Ultimate-Mod-Compatibility/releases/tag/v3.1.4) · [VirusTotal hash lookup](https://www.virustotal.com/gui/file/1c3914d840ecfaa9d335ce437de2d0ff2c3db3274262804bb5ed5ae5ca20b66e/detection) · [Changelog](#changelog)
 
 The conflict review window, health checks, guide and Tag Duel prompts are in English.
 
 > [!WARNING]
 > All-in-One includes Universal CPU Overhaul and enables it by default. Leave the standalone CPU mod disabled when using All-in-One.
 
-**Both players should update to 3.1.3.** Install over the existing helper, renew code trust when prompted and restart in modded mode. Back up your saves between runs.
+**Both players should update to 3.1.4.** Install over the existing helper, renew code trust when prompted and restart in modded mode. Back up your saves between runs.
 
 ## If startup keeps returning you to vanilla
 
@@ -23,9 +21,9 @@ The conflict review window, health checks, guide and Tag Duel prompts are in Eng
 Before uninstalling UMC, use **Restore original configuration** and let it finish.
 
 <details>
-<summary>SHA-256 for Ultimate_Mod_Compatibility_3.1.3.zip</summary>
+<summary>SHA-256 for Ultimate_Mod_Compatibility_3.1.4.zip</summary>
 
-`8c341ff032a54daa1f592742098757cc04aafbbb405ddc712e47193314fea69d`
+`1c3914d840ecfaa9d335ce437de2d0ff2c3db3274262804bb5ed5ae5ca20b66e`
 
 </details>
 
@@ -88,6 +86,10 @@ If the game closes unexpectedly, the reminder returns the next time the helper r
 For Rogue Duelist 0.2.67. Live online play between two PCs remains unverified.
 
 ## Changelog
+
+#### 3.1.4 · 2026-12-25
+
+- UMC now verifies the current Complete Collection files and clears outdated card text records after module changes. This prevents unnecessary reinstall prompts and lets dependent mods load again.
 
 #### 3.1.3 · 2026-12-24
 
